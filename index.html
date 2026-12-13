@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>29:11 Glass and Doors LLC | King &amp; Pierce County</title>
+  <meta name="description" content="29:11 Glass and Doors LLC offers commercial and residential glass repair and replacement across King County and Pierce County, WA." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      color: #1e293b;
+      background: linear-gradient(180deg, #e0f2fe 0%, #f0f9ff 30%, #f8fafc 100%);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0369a1 0%, #0284c7 50%, #0d9488 100%);
+      color: #ffffff;
+      padding: 4rem 1.5rem 3.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 5px solid #f59e0b;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fef3c7;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.85rem;
+      text-transform: uppercase;
+    }
+    header h1 {
+      margin: 0 0 0.6rem;
+      font-size: 2.4rem;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+    header p {
+      margin: 0 auto 1.75rem;
+      max-width: 640px;
+      color: #e0f2fe;
+      font-size: 1.1rem;
+    }
+    .btn-group {
+      display: flex;
+      gap: 0.85rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      background: #f59e0b;
+      color: #0f172a;
+      padding: 0.9rem 1.65rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { background: #fbbf24; transform: translateY(-2px); }
+    .btn-secondary {
+      background: #ffffff;
+      color: #0369a1;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .btn-secondary:hover { background: #f0f9ff; }
+    main {
+      max-width: 960px;
+      margin: 2.25rem auto;
+      padding: 0 1.25rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .photo-card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.12);
+      border: 1px solid #bae6fd;
+    }
+    .photo-card svg {
+      display: block;
+      width: 100%;
+      height: 190px;
+    }
+    .photo-caption {
+      padding: 0.9rem 1.1rem;
+      background: #ffffff;
+    }
+    .photo-caption h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1.05rem;
+      color: #0369a1;
+    }
+    .photo-caption p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+    .card {
+      background: #ffffff;
+      padding: 1.85rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+      margin-bottom: 1.5rem;
+      border-left: 6px solid #0284c7;
+    }
+    .card.teal { border-left-color: #0d9488; }
+    .card.amber { border-left-color: #f59e0b; }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 1.4rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #e0f2fe;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .service-item {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+    }
+    .service-item.teal-bg {
+      background: #f0fdfa;
+      border-color: #99f6e4;
+    }
+    .service-item.amber-bg {
+      background: #fffbeb;
+      border-color: #fde68a;
+    }
+    .service-item h3 {
+      margin: 0 0 0.4rem;
+      color: #0369a1;
+      font-size: 1.05rem;
+    }
+    .service-item.teal-bg h3 { color: #0f766e; }
+    .service-item.amber-bg h3 { color: #b45309; }
+    .service-item p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: #334155;
+    }
+    .cities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+    }
+    .city-pill {
+      background: #ccfbf1;
+      color: #0f766e;
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 0.75rem;
+    }
+    .contact-box {
+      flex: 1 1 240px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+    }
+    .contact-box strong {
+      display: block;
+      color: #b45309;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.25rem;
+    }
+    .contact-box a {
+      color: #0369a1;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.75rem 1rem;
+      font-size: 0.92rem;
+      margin-top: 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">King County &amp; Pierce County, WA</div>
+    <h1>29:11 Glass and Doors LLC</h1>
+    <p>Crystal-Clear Commercial &amp; Residential Glass Repair, Window Replacement, and Door Services</p>
+    <div class="btn-group">
+      <a class="btn" href="tel:+12533060459">Call or Text: (253) 306-0459</a>
+      <a class="btn btn-secondary" href="mailto:2911glassanddoors@gmail.com">Request a Free Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="gallery-grid">
+      <div class="photo-card">
+        <svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Modern Residential Double-Pane Window">
+          <defs>
+            <linearGradient id="sky1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#bae6fd"/>
+            </linearGradient>
+            <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="240" fill="#e2e8f0"/>
+          <line x1="0" y1="40" x2="400" y2="40" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="0" y1="80" x2="400" y2="80" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="0" y1="120" x2="400" y2="120" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="0" y1="160" x2="400" y2="160" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="0" y1="200" x2="400" y2="200" stroke="#cbd5e1" stroke-width="2"/>
+          <rect x="65" y="22" width="270" height="196" rx="6" fill="#0f172a"/>
+          <rect x="75" y="32" width="250" height="176" rx="3" fill="#ffffff"/>
+          <rect x="83" y="40" width="112" height="160" fill="url(#sky1)"/>
+          <rect x="205" y="40" width="112" height="160" fill="url(#sky1)"/>
+          <circle cx="115" cy="72" r="14" fill="#fde047"/>
+          <path d="M83 175 Q130 135 195 168 L195 200 L83 200 Z" fill="#10b981"/>
+          <path d="M205 168 Q265 130 317 175 L317 200 L205 200 Z" fill="#059669"/>
+          <rect x="83" y="92" width="112" height="5" fill="#ffffff"/>
+          <rect x="83" y="145" width="112" height="5" fill="#ffffff"/>
+          <rect x="205" y="92" width="112" height="5" fill="#ffffff"/>
+          <rect x="205" y="145" width="112" height="5" fill="#ffffff"/>
+          <polygon points="88,45 140,45 105,195 88,195" fill="url(#glare)"/>
+          <polygon points="210,45 262,45 227,195 210,195" fill="url(#glare)"/>
+        </svg>
+        <div class="photo-caption">
+          <h3>Residential Windows</h3>
+          <p>Foggy double-pane IGU replacement &amp; broken window glass repair.</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Commercial Glass Storefront and Entry Door">
+          <defs>
+            <linearGradient id="storeglass" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0284c7"/>
+              <stop offset="100%" stop-color="#7dd3fc"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="240" fill="#1e293b"/>
+          <rect x="20" y="16" width="360" height="32" rx="4" fill="#f59e0b"/>
+          <rect x="135" y="25" width="130" height="14" rx="3" fill="#0f172a" opacity="0.75"/>
+          <rect x="30" y="56" width="340" height="168" fill="#94a3b8"/>
+          <rect x="38" y="64" width="110" height="152" fill="url(#storeglass)"/>
+          <rect x="156" y="64" width="42" height="152" fill="url(#storeglass)"/>
+          <rect x="202" y="64" width="42" height="152" fill="url(#storeglass)"/>
+          <rect x="191" y="125" width="4" height="28" rx="2" fill="#f8fafc"/>
+          <rect x="205" y="125" width="4" height="28" rx="2" fill="#f8fafc"/>
+          <rect x="252" y="64" width="110" height="152" fill="url(#storeglass)"/>
+          <polygon points="45,70 85,70 55,210 45,210" fill="#ffffff" opacity="0.35"/>
+          <polygon points="162,70 185,70 168,210 162,210" fill="#ffffff" opacity="0.35"/>
+          <polygon points="258,70 298,70 268,210 258,210" fill="#ffffff" opacity="0.35"/>
+        </svg>
+        <div class="photo-caption">
+          <h3>Commercial Storefronts</h3>
+          <p>Storefront glass panels, safety glass, and commercial entry doors.</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sliding Glass Patio Door">
+          <defs>
+            <linearGradient id="patioglass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#14b8a6"/>
+              <stop offset="100%" stop-color="#99f6e4"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="240" fill="#fef3c7"/>
+          <rect x="0" y="205" width="400" height="35" fill="#d97706" opacity="0.3"/>
+          <rect x="55" y="18" width="290" height="192" rx="4" fill="#334155"/>
+          <rect x="65" y="28" width="130" height="172" fill="url(#patioglass)"/>
+          <rect x="205" y="28" width="130" height="172" fill="url(#patioglass)"/>
+          <rect x="212" y="102" width="6" height="34" rx="3" fill="#f59e0b"/>
+          <polygon points="75,36 125,36 90,192 75,192" fill="#ffffff" opacity="0.4"/>
+          <polygon points="218,36 268,36 233,192 218,192" fill="#ffffff" opacity="0.4"/>
+        </svg>
+        <div class="photo-caption">
+          <h3>Patio &amp; Entry Doors</h3>
+          <p>Sliding glass patio doors, door glass inserts, and hardware repair.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Our Glass &amp; Door Services</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <h3>Residential Glass Repair</h3>
+          <p>Broken window panes, foggy insulated glass units (IGUs), custom cut glass, and home window replacements.</p>
+        </div>
+        <div class="service-item teal-bg">
+          <h3>Commercial Glass &amp; Storefronts</h3>
+          <p>Storefront window replacement, tempered safety glass, commercial entry doors, and fast board-up service.</p>
+        </div>
+        <div class="service-item amber-bg">
+          <h3>Door Glass &amp; Hardware</h3>
+          <p>Sliding patio doors, entry door glass inserts, door closers, hinges, and alignment adjustments.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card teal">
+      <h2>Serving King County &amp; Pierce County</h2>
+      <p>Fast, reliable local service for homeowners, property managers, and businesses across the Puget Sound area:</p>
+      <div class="cities">
+        <span class="city-pill">Tacoma</span>
+        <span class="city-pill">Puyallup</span>
+        <span class="city-pill">Lakewood</span>
+        <span class="city-pill">Federal Way</span>
+        <span class="city-pill">Auburn</span>
+        <span class="city-pill">Kent</span>
+        <span class="city-pill">Renton</span>
+        <span class="city-pill">Bellevue</span>
+        <span class="city-pill">Seattle</span>
+      </div>
+    </div>
+
+    <div class="card amber">
+      <h2>Contact 29:11 Glass and Doors LLC</h2>
+      <p>Call, text, or email us today for fast estimates on residential or commercial glass and door work.</p>
+      <div class="contact-row">
+        <div class="contact-box">
+          <strong>Call or Text</strong>
+          <a href="tel:+12533060459">(253) 306-0459</a>
+        </div>
+        <div class="contact-box">
+          <strong>Email Us</strong>
+          <a href="mailto:2911glassanddoors@gmail.com">2911glassanddoors@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 29:11 Glass and Doors LLC &bull; King County &amp; Pierce County, WA
+  </footer>
+</body>
+</html>
